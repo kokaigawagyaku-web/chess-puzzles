@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="robots" content="noindex">
+<title>実際の対局から学ぶチェス問題</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="head">
+    <h1 id="site-title">実際の対局から学ぶチェス問題</h1>
+    <p id="site-intro" class="intro"></p>
+    <div class="progress-row">
+      <span id="progress-text">解いた数 0/0</span>
+      <div class="progress-bar" aria-hidden="true"><div id="progress-fill"></div></div>
+      <button type="button" id="reset-progress" class="linklike">記録をリセット</button>
+    </div>
+  </header>
+
+  <nav id="plist" class="plist" aria-label="問題一覧"></nav>
+
+  <section id="problem" class="problem" aria-live="polite">
+    <div class="pmeta">
+      <div id="p-section" class="p-section"></div>
+      <h2 id="p-title" class="p-title"></h2>
+      <div id="p-meta" class="p-meta-line"></div>
+    </div>
+
+    <div class="board-area">
+      <div class="board-row">
+        <div id="eval-bar" class="eval-bar" role="img" aria-label="評価値">
+          <div id="eval-white" class="eval-white"></div>
+          <span id="eval-num" class="eval-num bottom on-white"></span>
+        </div>
+        <div id="board" class="board" role="grid" aria-label="チェス盤"></div>
+      </div>
+      <div class="move-nav" role="group" aria-label="局面の前後移動">
+        <button type="button" id="nav-first" class="navbtn">⏮</button>
+        <button type="button" id="nav-prev" class="navbtn">◀</button>
+        <button type="button" id="nav-next" class="navbtn">▶</button>
+        <button type="button" id="nav-last" class="navbtn">⏭</button>
+      </div>
+      <div class="move-caption-row">
+        <span id="move-caption" class="move-caption"></span>
+        <button type="button" id="nav-puzzle" class="linklike" hidden>問題の局面に戻る</button>
+      </div>
+      <div id="mode-toggle" class="mode-toggle" role="group" aria-label="表示する手順" hidden>
+        <button type="button" id="mode-best" class="btn small">最善手順</button>
+        <button type="button" id="mode-played" class="btn small">実戦</button>
+      </div>
+      <p id="nav-note" class="nav-note"></p>
+    </div>
+
+    <div class="panel">
+      <p id="turn-label" class="turn-label"></p>
+      <p id="prompt" class="prompt"></p>
+      <p id="prev-label" class="prev-label"></p>
+      <div id="feedback" class="feedback" role="status"></div>
+      <div id="controls" class="controls">
+        <button type="button" id="btn-retry" class="btn" hidden>やり直す</button>
+        <button type="button" id="btn-hint" class="btn">ヒント</button>
+        <button type="button" id="btn-answer" class="btn">答えを見る</button>
+      </div>
+      <div id="hint-box" class="hint-box" hidden></div>
+
+      <div id="result" class="result" hidden>
+        <dl class="facts">
+          <div><dt>あなたの手</dt><dd id="r-user"></dd></div>
+          <div><dt>実戦の手</dt><dd id="r-played"></dd></div>
+          <div><dt>最善手</dt><dd id="r-best"></dd></div>
+          <div id="r-accepted-row"><dt>正解になる手</dt><dd id="r-accepted"></dd></div>
+        </dl>
+        <p id="r-expl" class="expl"></p>
+        <p class="game-link"><a id="r-game" href="#" target="_blank" rel="noopener">この対局を見る ↗</a></p>
+        <div class="again-row"><button type="button" id="btn-again" class="btn">もう一度解く</button></div>
+        <div class="line-box">
+          <div class="line-head">最善手順</div>
+          <div id="line-moves" class="line-moves"></div>
+        </div>
+      </div>
+
+      <div class="nav-row">
+        <button type="button" id="btn-prev" class="btn">← 前の問題</button>
+        <button type="button" id="btn-next" class="btn primary">次の問題 →</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <details>
+      <summary>ライセンス</summary>
+      <p>chess.js（BSD-2-Clause）。駒の画像は python-chess に含まれる Cburnett の駒（GPL-3.0以降）。<a href="vendor/chess.js-LICENSE.txt">chess.js LICENSE</a> ／ <a href="vendor/python-chess-LICENSE.txt">python-chess LICENSE</a></p>
+    </details>
+  </footer>
+</main>
+
+<div id="promo" class="promo" hidden>
+  <div class="promo-box">
+    <p>成る駒を選んでね</p>
+    <div id="promo-choices" class="promo-choices"></div>
+  </div>
+</div>
+
+<script src="problems.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
