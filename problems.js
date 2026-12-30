@@ -28,6 +28,11 @@ window.PUZZLE_DATA = {
       "id": "castle",
       "title": "キャスリングしよう",
       "intro": "キングが真ん中に残っている局面。キャスリングできるなら、ほかの手と比べてみよう。"
+    },
+    {
+      "id": "endgame",
+      "title": "終盤の大悪手を避けよう",
+      "intro": "終盤で評価が大きく落ちた局面。相手の狙いや、自分の駒の守り、キングの位置を確かめよう。"
     }
   ],
   "problems": [
@@ -3260,6 +3265,663 @@ window.PUZZLE_DATA = {
         }
       ],
       "eval": "+0.49"
+    },
+    {
+      "id": "G1",
+      "gameUrl": "https://www.chess.com/game/live/189681749502",
+      "section": "endgame",
+      "title": "当たっているクイーンをどうする？",
+      "hint": "d4の白クイーンに、g7の黒ビショップが当たっている。クイーンを逃がす手や、斜めの利きをさえぎる手を比べてみよう。",
+      "explanation": "実戦の35.g4??は、g7の黒ビショップに当たっているd4のクイーンを放置した手で、35...Bxd4+とチェックでクイーンを取られた。35.Qd8ならクイーン交換を持ちかけられ、35.e5ならポーンでビショップの斜めの利きをさえぎれた。",
+      "meta": "2026-12-15　Chess.com 10分　白番　負け",
+      "ratings": "自分 1732 ／ 相手 1802",
+      "fen": "8/4q1bp/6pk/1P6/1n1QPP2/7P/P5P1/3R2K1 w - - 1 35",
+      "sideToMove": "white",
+      "orientation": "white",
+      "prevMove": {
+        "uci": "g5h6",
+        "label": "34...Kh6"
+      },
+      "played": {
+        "uci": "g2g4",
+        "label": "35.g4",
+        "mark": "??",
+        "eval": "-11.78",
+        "continuation": [
+          {
+            "uci": "g7d4",
+            "label": "35...Bxd4+",
+            "eval": "-9.69"
+          },
+          {
+            "uci": "d1d4",
+            "label": "36.Rxd4",
+            "eval": "-9.57"
+          },
+          {
+            "uci": "e7c5",
+            "label": "36...Qc5",
+            "eval": "-10.52"
+          },
+          {
+            "uci": "g1f1",
+            "label": "37.Kf1",
+            "eval": "-10.40"
+          }
+        ],
+        "afterEval": "-10.08"
+      },
+      "best": {
+        "uci": "d4d8",
+        "label": "35.Qd8",
+        "eval": "+7.48",
+        "line": [
+          {
+            "uci": "d4d8",
+            "label": "35.Qd8",
+            "eval": "+6.61"
+          },
+          {
+            "uci": "e7d8",
+            "label": "35...Qxd8",
+            "eval": "+6.34"
+          },
+          {
+            "uci": "d1d8",
+            "label": "36.Rxd8",
+            "eval": "+6.12"
+          },
+          {
+            "uci": "g7b2",
+            "label": "36...Bb2",
+            "eval": "+6.34"
+          },
+          {
+            "uci": "e4e5",
+            "label": "37.e5",
+            "eval": "+6.36"
+          },
+          {
+            "uci": "g6g5",
+            "label": "37...g5",
+            "eval": "+7.17"
+          },
+          {
+            "uci": "d8d6",
+            "label": "38.Rd6+",
+            "eval": "+6.01"
+          }
+        ]
+      },
+      "accepted": [
+        {
+          "uci": "d4d8",
+          "label": "35.Qd8",
+          "eval": "+7.48"
+        },
+        {
+          "uci": "e4e5",
+          "label": "35.e5",
+          "eval": "+7.39"
+        },
+        {
+          "uci": "d4f2",
+          "label": "35.Qf2",
+          "eval": "+7.37"
+        },
+        {
+          "uci": "d4c4",
+          "label": "35.Qc4",
+          "eval": "+7.20"
+        }
+      ],
+      "history": [
+        {
+          "fen": "2Q1qk2/6bp/6p1/1P6/1n1pP3/7P/P4PP1/3R2K1 w - - 2 30",
+          "uci": "f7e8",
+          "label": "29...Qe8",
+          "eval": "+7.30"
+        },
+        {
+          "fen": "4qk2/6bp/6p1/1PQ5/1n1pP3/7P/P4PP1/3R2K1 b - - 3 30",
+          "uci": "c8c5",
+          "label": "30.Qc5+",
+          "eval": "+7.41"
+        },
+        {
+          "fen": "5k2/4q1bp/6p1/1PQ5/1n1pP3/7P/P4PP1/3R2K1 w - - 4 31",
+          "uci": "e8e7",
+          "label": "30...Qe7",
+          "eval": "+7.24"
+        },
+        {
+          "fen": "2Q2k2/4q1bp/6p1/1P6/1n1pP3/7P/P4PP1/3R2K1 b - - 5 31",
+          "uci": "c5c8",
+          "label": "31.Qc8+",
+          "eval": "+7.34"
+        },
+        {
+          "fen": "2Q5/4qkbp/6p1/1P6/1n1pP3/7P/P4PP1/3R2K1 w - - 6 32",
+          "uci": "f8f7",
+          "label": "31...Kf7",
+          "eval": "+7.15"
+        },
+        {
+          "fen": "8/4qkbp/6p1/1P6/1nQpP3/7P/P4PP1/3R2K1 b - - 7 32",
+          "uci": "c8c4",
+          "label": "32.Qc4+",
+          "eval": "+7.27"
+        },
+        {
+          "fen": "8/4q1bp/5kp1/1P6/1nQpP3/7P/P4PP1/3R2K1 w - - 8 33",
+          "uci": "f7f6",
+          "label": "32...Kf6",
+          "eval": "+7.96"
+        },
+        {
+          "fen": "8/4q1bp/5kp1/1P6/1n1QP3/7P/P4PP1/3R2K1 b - - 0 33",
+          "uci": "c4d4",
+          "label": "33.Qxd4+",
+          "eval": "+8.23"
+        },
+        {
+          "fen": "8/4q1bp/6p1/1P4k1/1n1QP3/7P/P4PP1/3R2K1 w - - 1 34",
+          "uci": "f6g5",
+          "label": "33...Kg5",
+          "eval": "+8.17"
+        },
+        {
+          "fen": "8/4q1bp/6p1/1P4k1/1n1QPP2/7P/P5P1/3R2K1 b - - 0 34",
+          "uci": "f2f4",
+          "label": "34.f4+",
+          "eval": "+6.54"
+        }
+      ],
+      "eval": "+6.49"
+    },
+    {
+      "id": "G2",
+      "gameUrl": "https://www.chess.com/game/live/189667457650",
+      "section": "endgame",
+      "title": "ポーンだけの終盤、どちらのポーンを突く？",
+      "hint": "キングとポーンだけの終盤。黒がポーンを突くと、白がポーンを突いて返す余裕ができる。突かずに済む手はない？",
+      "explanation": "実戦の48...f6??のあと、49.h4から白がキング側のポーンを突いて主導権をにぎり、形勢が逆転した。48...g6なら黒のほうが待ち手として使えて、黒キングがc5のポーンを取りに行けた。",
+      "meta": "2026-12-15　Chess.com 15+10　黒番　負け",
+      "ratings": "自分 1740 ／ 相手 1718",
+      "fen": "8/5pp1/2k5/2Pp4/p2K4/P5PP/8/8 b - - 0 48",
+      "sideToMove": "black",
+      "orientation": "black",
+      "prevMove": {
+        "uci": "g2g3",
+        "label": "48.g3"
+      },
+      "played": {
+        "uci": "f7f6",
+        "label": "48...f6",
+        "mark": "??",
+        "eval": "+10.34",
+        "continuation": [
+          {
+            "uci": "h3h4",
+            "label": "49.h4",
+            "eval": "+6.52"
+          },
+          {
+            "uci": "c6d7",
+            "label": "49...Kd7",
+            "eval": "+8.04"
+          },
+          {
+            "uci": "d4d5",
+            "label": "50.Kxd5",
+            "eval": "+7.53"
+          },
+          {
+            "uci": "g7g6",
+            "label": "50...g6",
+            "eval": "+8.05"
+          }
+        ],
+        "afterEval": "+5.92"
+      },
+      "best": {
+        "uci": "g7g6",
+        "label": "48...g6",
+        "eval": "-8.19",
+        "line": [
+          {
+            "uci": "g7g6",
+            "label": "48...g6",
+            "eval": "-7.12"
+          },
+          {
+            "uci": "h3h4",
+            "label": "49.h4",
+            "eval": "-6.41"
+          },
+          {
+            "uci": "f7f5",
+            "label": "49...f5",
+            "eval": "-8.51"
+          },
+          {
+            "uci": "d4e5",
+            "label": "50.Ke5",
+            "eval": "-6.19"
+          },
+          {
+            "uci": "c6c5",
+            "label": "50...Kxc5",
+            "eval": "-7.90"
+          },
+          {
+            "uci": "e5f6",
+            "label": "51.Kf6",
+            "eval": "-8.01"
+          },
+          {
+            "uci": "d5d4",
+            "label": "51...d4",
+            "eval": "-8.34"
+          }
+        ]
+      },
+      "accepted": [
+        {
+          "uci": "g7g6",
+          "label": "48...g6",
+          "eval": "-8.19"
+        }
+      ],
+      "history": [
+        {
+          "fen": "5k2/5pp1/3p4/r7/p1RP4/P2K3P/6P1/8 b - - 5 43",
+          "uci": "e2d3",
+          "label": "43.Kd3",
+          "eval": "+0.00"
+        },
+        {
+          "fen": "8/4kpp1/3p4/r7/p1RP4/P2K3P/6P1/8 w - - 6 44",
+          "uci": "f8e7",
+          "label": "43...Ke7",
+          "eval": "+0.00"
+        },
+        {
+          "fen": "8/4kpp1/3p4/r7/p1RP4/P1K4P/6P1/8 b - - 7 44",
+          "uci": "d3c3",
+          "label": "44.Kc3",
+          "eval": "-0.01"
+        },
+        {
+          "fen": "8/4kpp1/8/r2p4/p1RP4/P1K4P/6P1/8 w - - 0 45",
+          "uci": "d6d5",
+          "label": "44...d5",
+          "eval": "+0.48"
+        },
+        {
+          "fen": "8/4kpp1/8/r1Rp4/p2P4/P1K4P/6P1/8 b - - 1 45",
+          "uci": "c4c5",
+          "label": "45.Rc5",
+          "eval": "+0.09"
+        },
+        {
+          "fen": "8/4kpp1/8/2rp4/p2P4/P1K4P/6P1/8 w - - 0 46",
+          "uci": "a5c5",
+          "label": "45...Rxc5+",
+          "eval": "+3.44"
+        },
+        {
+          "fen": "8/4kpp1/8/2Pp4/p7/P1K4P/6P1/8 b - - 0 46",
+          "uci": "d4c5",
+          "label": "46.dxc5",
+          "eval": "+4.38"
+        },
+        {
+          "fen": "8/3k1pp1/8/2Pp4/p7/P1K4P/6P1/8 w - - 1 47",
+          "uci": "e7d7",
+          "label": "46...Kd7",
+          "eval": "+4.67"
+        },
+        {
+          "fen": "8/3k1pp1/8/2Pp4/p2K4/P6P/6P1/8 b - - 2 47",
+          "uci": "c3d4",
+          "label": "47.Kd4",
+          "eval": "-0.35"
+        },
+        {
+          "fen": "8/5pp1/2k5/2Pp4/p2K4/P6P/6P1/8 w - - 3 48",
+          "uci": "d7c6",
+          "label": "47...Kc6",
+          "eval": "-0.26"
+        }
+      ],
+      "eval": "-5.88"
+    },
+    {
+      "id": "G3",
+      "gameUrl": "https://www.chess.com/game/live/189872946782",
+      "section": "endgame",
+      "title": "c2に入り込んだナイトと、a1のルーク",
+      "hint": "c2の黒ナイトが、a1の白ルークを狙っている。a1のルークを守っている駒はある？",
+      "explanation": "a1の白ルークは守られていない駒で、c2の黒ナイトに狙われていた。実戦の19.Bd2??はルークを放置した手で、19...Nxa1とただ取りされた。19.Ra2ならルークを逃がしながら、c2のナイトに当てられた。",
+      "meta": "2026-12-17　Chess.com 15+10　白番　負け",
+      "ratings": "自分 1685 ／ 相手 1637",
+      "fen": "2kr4/1pp2ppp/p7/3n4/8/P1N1P3/1Pn1KPPP/R1B5 w - - 4 19",
+      "sideToMove": "white",
+      "orientation": "white",
+      "prevMove": {
+        "uci": "e7d5",
+        "label": "18...Nd5"
+      },
+      "played": {
+        "uci": "c1d2",
+        "label": "19.Bd2",
+        "mark": "??",
+        "eval": "-7.34",
+        "continuation": [
+          {
+            "uci": "c2a1",
+            "label": "19...Nxa1",
+            "eval": "-7.38"
+          },
+          {
+            "uci": "c3d5",
+            "label": "20.Nxd5",
+            "eval": "-7.21"
+          },
+          {
+            "uci": "d8d5",
+            "label": "20...Rxd5",
+            "eval": "-7.24"
+          },
+          {
+            "uci": "g2g4",
+            "label": "21.g4",
+            "eval": "-7.00"
+          }
+        ],
+        "afterEval": "-7.57"
+      },
+      "best": {
+        "uci": "a1a2",
+        "label": "19.Ra2",
+        "eval": "+5.30",
+        "line": [
+          {
+            "uci": "a1a2",
+            "label": "19.Ra2",
+            "eval": "+5.27"
+          },
+          {
+            "uci": "a6a5",
+            "label": "19...a5",
+            "eval": "+5.28"
+          },
+          {
+            "uci": "c3d5",
+            "label": "20.Nxd5",
+            "eval": "+5.36"
+          },
+          {
+            "uci": "d8d5",
+            "label": "20...Rxd5",
+            "eval": "+5.22"
+          },
+          {
+            "uci": "b2b3",
+            "label": "21.b3",
+            "eval": "+5.07"
+          },
+          {
+            "uci": "d5c5",
+            "label": "21...Rc5",
+            "eval": "+5.15"
+          },
+          {
+            "uci": "c1d2",
+            "label": "22.Bd2",
+            "eval": "+5.22"
+          }
+        ]
+      },
+      "accepted": [
+        {
+          "uci": "a1a2",
+          "label": "19.Ra2",
+          "eval": "+5.30"
+        }
+      ],
+      "history": [
+        {
+          "fen": "2k3nr/1pp2ppp/p1n5/8/8/2N1P3/PPP2PPP/R1Br2K1 w - - 0 14",
+          "uci": "d6d1",
+          "label": "13...Rxd1+",
+          "eval": "+1.98"
+        },
+        {
+          "fen": "2k3nr/1pp2ppp/p1n5/8/8/4P3/PPP2PPP/R1BN2K1 b - - 0 14",
+          "uci": "c3d1",
+          "label": "14.Nxd1",
+          "eval": "+2.06"
+        },
+        {
+          "fen": "2k4r/1pp1nppp/p1n5/8/8/4P3/PPP2PPP/R1BN2K1 w - - 1 15",
+          "uci": "g8e7",
+          "label": "14...Nge7",
+          "eval": "+2.06"
+        },
+        {
+          "fen": "2k4r/1pp1nppp/p1n5/8/8/2N1P3/PPP2PPP/R1B3K1 b - - 2 15",
+          "uci": "d1c3",
+          "label": "15.Nc3",
+          "eval": "+0.12"
+        },
+        {
+          "fen": "2k4r/1pp1nppp/p7/8/1n6/2N1P3/PPP2PPP/R1B3K1 w - - 3 16",
+          "uci": "c6b4",
+          "label": "15...Nb4",
+          "eval": "+0.17"
+        },
+        {
+          "fen": "2k4r/1pp1nppp/p7/8/1n6/P1N1P3/1PP2PPP/R1B3K1 b - - 0 16",
+          "uci": "a2a3",
+          "label": "16.a3",
+          "eval": "+0.12"
+        },
+        {
+          "fen": "2k4r/1pp1nppp/p7/8/8/P1N1P3/1Pn2PPP/R1B3K1 w - - 0 17",
+          "uci": "b4c2",
+          "label": "16...Nxc2",
+          "eval": "+0.12"
+        },
+        {
+          "fen": "2k4r/1pp1nppp/p7/8/8/P1N1P3/1Pn2PPP/R1B2K2 b - - 1 17",
+          "uci": "g1f1",
+          "label": "17.Kf1",
+          "eval": "-7.59"
+        },
+        {
+          "fen": "2kr4/1pp1nppp/p7/8/8/P1N1P3/1Pn2PPP/R1B2K2 w - - 2 18",
+          "uci": "h8d8",
+          "label": "17...Rd8",
+          "eval": "+1.29"
+        },
+        {
+          "fen": "2kr4/1pp1nppp/p7/8/8/P1N1P3/1Pn1KPPP/R1B5 b - - 3 18",
+          "uci": "f1e2",
+          "label": "18.Ke2",
+          "eval": "-7.65"
+        }
+      ],
+      "eval": "+5.16"
+    },
+    {
+      "id": "G4",
+      "gameUrl": "https://www.chess.com/game/live/189699249220",
+      "section": "endgame",
+      "title": "ルーク2枚のリード、キングはどこへ？",
+      "hint": "黒はルーク2枚でリードしている。キングを動かすなら、f7の白ルークにh列でチェックされる位置に入らないようにしよう。",
+      "explanation": "実戦の45...Kh4??でキングがh列に入り、46.Rh7+のチェックを許した。キングがh列からどくと、47.Rxh1でh1のルークを取られる。45...g5ならこのチェックを受けずに済んだ。",
+      "meta": "2026-12-15　Chess.com 10分　黒番　負け",
+      "ratings": "自分 1714 ／ 相手 1710",
+      "fen": "8/5R2/p5p1/8/3P2r1/1P2P1k1/PKP5/7r b - - 0 45",
+      "sideToMove": "black",
+      "orientation": "black",
+      "prevMove": {
+        "uci": "d2d4",
+        "label": "45.d4"
+      },
+      "played": {
+        "uci": "g3h4",
+        "label": "45...Kh4",
+        "mark": "??",
+        "eval": "+6.34",
+        "continuation": [
+          {
+            "uci": "f7h7",
+            "label": "46.Rh7+",
+            "eval": "+6.52"
+          },
+          {
+            "uci": "h4g5",
+            "label": "46...Kg5",
+            "eval": "+6.29"
+          },
+          {
+            "uci": "h7h1",
+            "label": "47.Rxh1",
+            "eval": "+6.07"
+          },
+          {
+            "uci": "g5f6",
+            "label": "47...Kf6",
+            "eval": "+6.08"
+          }
+        ],
+        "afterEval": "+6.44"
+      },
+      "best": {
+        "uci": "g6g5",
+        "label": "45...g5",
+        "eval": "-5.47",
+        "line": [
+          {
+            "uci": "g6g5",
+            "label": "45...g5",
+            "eval": "-4.49"
+          },
+          {
+            "uci": "d4d5",
+            "label": "46.d5",
+            "eval": "-4.44"
+          },
+          {
+            "uci": "g4e4",
+            "label": "46...Re4",
+            "eval": "-4.68"
+          },
+          {
+            "uci": "d5d6",
+            "label": "47.d6",
+            "eval": "-5.43"
+          },
+          {
+            "uci": "e4e6",
+            "label": "47...Re6",
+            "eval": "-4.56"
+          },
+          {
+            "uci": "f7f5",
+            "label": "48.Rf5",
+            "eval": "-4.46"
+          },
+          {
+            "uci": "e6d6",
+            "label": "48...Rxd6",
+            "eval": "-4.63"
+          }
+        ]
+      },
+      "accepted": [
+        {
+          "uci": "g6g5",
+          "label": "45...g5",
+          "eval": "-5.47"
+        },
+        {
+          "uci": "g4e4",
+          "label": "45...Re4",
+          "eval": "-5.27"
+        },
+        {
+          "uci": "h1h2",
+          "label": "45...Rh2",
+          "eval": "-5.19"
+        }
+      ],
+      "history": [
+        {
+          "fen": "7r/2p1RR2/p5p1/7p/6r1/1P2P1k1/PKPP4/8 b - - 0 40",
+          "uci": "e5e7",
+          "label": "40.Rexe7",
+          "eval": "-4.66"
+        },
+        {
+          "fen": "7r/2p1RR2/p5p1/8/6rp/1P2P1k1/PKPP4/8 w - - 0 41",
+          "uci": "h5h4",
+          "label": "40...h4",
+          "eval": "-4.41"
+        },
+        {
+          "fen": "7r/2R2R2/p5p1/8/6rp/1P2P1k1/PKPP4/8 b - - 0 41",
+          "uci": "e7c7",
+          "label": "41.Rxc7",
+          "eval": "-5.11"
+        },
+        {
+          "fen": "7r/2R2R2/p5p1/8/6r1/1P2P1kp/PKPP4/8 w - - 0 42",
+          "uci": "h4h3",
+          "label": "41...h3",
+          "eval": "-4.95"
+        },
+        {
+          "fen": "7r/2R5/p5p1/8/6r1/1P2P1kp/PKPP4/5R2 b - - 1 42",
+          "uci": "f7f1",
+          "label": "42.Rf1",
+          "eval": "-5.39"
+        },
+        {
+          "fen": "7r/2R5/p5p1/8/6r1/1P2P1k1/PKPP3p/5R2 w - - 0 43",
+          "uci": "h3h2",
+          "label": "42...h2",
+          "eval": "-5.38"
+        },
+        {
+          "fen": "7r/5R2/p5p1/8/6r1/1P2P1k1/PKPP3p/5R2 b - - 1 43",
+          "uci": "c7f7",
+          "label": "43.Rcf7",
+          "eval": "-6.32"
+        },
+        {
+          "fen": "7r/5R2/p5p1/8/6r1/1P2P1k1/PKPP4/5R1q w - - 0 44",
+          "uci": "h2h1q",
+          "label": "43...h1=Q",
+          "eval": "-4.91"
+        },
+        {
+          "fen": "7r/5R2/p5p1/8/6r1/1P2P1k1/PKPP4/7R b - - 0 44",
+          "uci": "f1h1",
+          "label": "44.Rxh1",
+          "eval": "-4.20"
+        },
+        {
+          "fen": "8/5R2/p5p1/8/6r1/1P2P1k1/PKPP4/7r w - - 0 45",
+          "uci": "h8h1",
+          "label": "44...Rxh1",
+          "eval": "-4.29"
+        }
+      ],
+      "eval": "-4.33"
     }
   ],
   "ui": {
